@@ -1,0 +1,167 @@
+================================================================================
+                    B+ TREE REPOSITORY ANALYSIS RESULTS
+================================================================================
+
+Generated: 2025-11-17
+Script: analyze_repos.py
+
+================================================================================
+                              HAIKU SUMMARIES
+================================================================================
+
+BPlusTree (Go):
+    Generic types bloom
+    Go's constraints guide the keys
+    Two days, tree takes root
+
+BPlusTree2 (Rust):
+    Rust's safety first
+    Test-driven, one step at time
+    Traits shape the structure
+
+BPlusTree3 (Rust+Python):
+    Rust and Python dance
+    Arena memory flies fast
+    Four months, battle-tested
+
+BPlusTreeMap4 (Rust no_std):
+    No std, raw pointers
+    Cache lines carved with precision
+    One month, speed refined
+
+================================================================================
+                           DETAILED STATISTICS
+================================================================================
+
+┌─────────────────┬────────────┬────────────┬────────────┬────────────────┐
+│ Repository      │ BPlusTree  │ BPlusTree2 │ BPlusTree3 │ BPlusTreeMap4  │
+├─────────────────┼────────────┼────────────┼────────────┼────────────────┤
+│ Language        │ Go         │ Rust       │ Rust+Py    │ Rust (no_std)  │
+│ First Commit    │ 2025-05-05 │ 2025-05-09 │ 2025-05-20 │ 2025-09-17     │
+│ Last Commit     │ 2025-05-07 │ 2025-05-20 │ 2025-09-12 │ 2025-10-17     │
+│ Duration        │ 2 days     │ 11 days    │ 115 days   │ 30 days        │
+│                 │ (0.3 wks)  │ (1.6 wks)  │ (16.4 wks) │ (4.3 wks)      │
+├─────────────────┼────────────┼────────────┼────────────┼────────────────┤
+│ Total Commits   │ 23         │ 50         │ 461        │ 70             │
+│ LLM Commits     │ 13         │ 35         │ 212        │ 18             │
+│ LLM %           │ 56.5%      │ 70.0%      │ 46.0%      │ 25.7%          │
+├─────────────────┼────────────┼────────────┼────────────┼────────────────┤
+│ Lines of Code   │ 4,551      │ 4,437      │ 17,723     │ 14,126         │
+│ Lines of Tests  │ 2,039      │ 1,754      │ 8,181      │ 7,117          │
+│ Test/Code Ratio │ 0.45       │ 0.40       │ 0.46       │ 0.50           │
+└─────────────────┴────────────┴────────────┴────────────┴────────────────┘
+
+================================================================================
+                              KEY INSIGHTS
+================================================================================
+
+EVOLUTION TIMELINE:
+  BPlusTree (Go)      →  BPlusTree2 (Rust)  →  BPlusTree3 (Prod)  →  BPlusTreeMap4 (Perf)
+  May 5-7, 2025          May 9-20, 2025         May 20-Sep 12         Sep 17-Oct 17
+  2 days                 11 days                115 days              30 days
+  Exploration            Learning TDD           Production            Optimization
+
+DEVELOPMENT VELOCITY:
+  • BPlusTree:     11.5 commits/day  (rapid prototyping)
+  • BPlusTree2:     4.5 commits/day  (disciplined TDD)
+  • BPlusTree3:     4.0 commits/day  (sustained development)
+  • BPlusTreeMap4:  2.3 commits/day  (careful optimization)
+
+CODE GROWTH:
+  • BPlusTree:      4,551 LOC  (baseline)
+  • BPlusTree2:     4,437 LOC  (similar scope, different language)
+  • BPlusTree3:    17,723 LOC  (3.9x - dual language + production features)
+  • BPlusTreeMap4: 14,126 LOC  (3.1x - extensive optimization + docs)
+
+TEST DISCIPLINE:
+  • Consistent ~45% test coverage across all repos
+  • Trend: 0.40 → 0.45 → 0.46 → 0.50 (improving!)
+  • BPlusTreeMap4 has highest test ratio (0.50) with adversarial tests
+
+LLM ASSISTANCE TREND:
+  • BPlusTree2:     70.0% (highest - learning phase)
+  • BPlusTree:      56.5% (exploration)
+  • BPlusTree3:     46.0% (production - more human expertise)
+  • BPlusTreeMap4:  25.7% (lowest - complex optimization work)
+  
+  Interpretation: As expertise grew, LLM assistance decreased, suggesting
+  more nuanced, performance-critical work requiring deep human insight.
+
+FOCUS AREAS:
+  • BPlusTree:      Generic type systems, Go constraints
+  • BPlusTree2:     TDD methodology, Rust trait system
+  • BPlusTree3:     Production readiness, dual-language support, benchmarking
+  • BPlusTreeMap4:  Raw memory optimization, no_std, profiling
+
+DOCUMENTATION:
+  • BPlusTree:      5 planning docs (generic_*.md, implementation_*.md)
+  • BPlusTree2:     1 plan.md with 81-item test checklist
+  • BPlusTree3:     20+ docs (ADRs, profiling, optimization plans)
+  • BPlusTreeMap4:  50+ docs (every optimization decision documented)
+
+PERFORMANCE CLAIMS:
+  • BPlusTree3:     32-68% faster range scans vs std::BTreeMap
+                    23-68% faster GET operations
+                    2.5x faster than SortedDict (Python)
+  
+  • BPlusTreeMap4:  1.1-3x faster partial iteration vs std::BTreeMap
+                    Optimized for cache lines and memory layout
+
+================================================================================
+                           METHODOLOGY INSIGHTS
+================================================================================
+
+TEST-DRIVEN DEVELOPMENT:
+  All repos follow TDD principles with varying strictness:
+  • BPlusTree2: Explicit "write test → compile → pass → tidy" cycle
+  • BPlusTree3: Comprehensive test suite with adversarial patterns
+  • BPlusTreeMap4: 50% test coverage with memory safety audits
+
+COMMIT DISCIPLINE:
+  • BPlusTree2: Separates structural (tidying) from behavioral commits
+  • BPlusTree3: 461 commits over 16 weeks = sustained iteration
+  • BPlusTreeMap4: Detailed commit messages documenting optimization decisions
+
+PROFILING & OPTIMIZATION:
+  • BPlusTree3: Criterion benchmarks, Instruments profiling
+  • BPlusTreeMap4: Flamegraphs, assembly analysis, cycle-level profiling
+  • Both: Extensive documentation of performance work
+
+LANGUAGE CHOICES:
+  • Go:    Generics exploration, simpler memory model
+  • Rust:  Safety + performance, arena allocation, no_std capability
+  • Python: Accessibility, C extensions for performance
+
+================================================================================
+                              CONCLUSIONS
+================================================================================
+
+1. ITERATIVE IMPROVEMENT: Each repo builds on lessons from previous attempts
+   - Go → Rust: Language evolution for performance
+   - Rust basic → Rust optimized: Deepening expertise
+   - Dual-language: Accessibility + performance
+
+2. TESTING MATTERS: Consistent ~45% test/code ratio shows discipline
+   - Trend toward higher ratios (0.50 in BPlusTreeMap4)
+   - Adversarial testing in later repos
+   - Memory safety audits in no_std implementation
+
+3. PERFORMANCE FOCUS: Evolution from correctness → optimization
+   - BPlusTree2: Get it working
+   - BPlusTree3: Make it fast (benchmarked)
+   - BPlusTreeMap4: Make it faster (profiled)
+
+4. DOCUMENTATION GROWTH: Later repos extensively document decisions
+   - BPlusTree3: 20+ docs
+   - BPlusTreeMap4: 50+ docs
+   - Shows maturity and production readiness
+
+5. LLM COLLABORATION: Decreasing LLM % suggests growing human expertise
+   - 70% → 25.7% over 5 months
+   - Complex optimization requires deep human insight
+   - LLM effective for boilerplate and learning phases
+
+================================================================================
+                                END REPORT
+================================================================================
+
